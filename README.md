@@ -12,6 +12,8 @@ The game is a family game to play together, to get to know English, so imagine y
 
 This is the registered motto.
 
+# How obtain the libraries updated between ricompilation (italian)
+https://www.youtube.com/watch?v=-h6lYc9GolA
 
 ## Using the dark theme
 
